@@ -1,0 +1,284 @@
+# Reading C:/intelFPGA/18.1/modelsim_ase/tcl/vsim/pref.tcl
+project open C:/intelFPGA/18.1/LC3
+# Loading project LC3
+# Compile of tb_ALU.v was successful.
+# 1 compiles, 1 failed with no errors.
+# Compile of ALU.v was successful.
+# Compile of tb_ALU.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Compile of ALU.v was successful.
+# Compile of tb_ALU.v was successful.
+# Compile of register_file.v was successful.
+# 3 compiles, 0 failed with no errors.
+# Compile of ALU.v was successful.
+# Compile of tb_ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# 4 compiles, 0 failed with no errors.
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# 5 compiles, 0 failed with no errors.
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v failed with 1 errors.
+# 6 compiles, 1 failed with 1 error.
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# 6 compiles, 0 failed with no errors.
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+# Load canceled
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+# Load canceled
+vsim -gui work.main
+# vsim -gui work.main 
+# Start time: 18:04:44 on Jan 04,2026
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# ** Error: (vsim-3033) C:/intelFPGA/18.1/main.v(94): Instantiation of 'register_file' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /main File: C:/intelFPGA/18.1/main.v
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# ** Error: (vsim-3033) C:/intelFPGA/18.1/main.v(111): Instantiation of 'alu' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /main File: C:/intelFPGA/18.1/main.v
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# Error loading design
+# End time: 18:04:45 on Jan 04,2026, Elapsed time: 0:00:01
+# Errors: 2, Warnings: 0
+vsim -gui work.tb_main
+# vsim -gui work.tb_main 
+# Start time: 18:05:49 on Jan 04,2026
+# ** Error: (vsim-3170) Could not find 'tb_main'.
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# Error loading design
+# End time: 18:05:49 on Jan 04,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim -gui work.tb_main
+# vsim -gui work.tb_main 
+# Start time: 18:06:09 on Jan 04,2026
+# ** Error: (vsim-3170) Could not find 'tb_main'.
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# Error loading design
+# End time: 18:06:09 on Jan 04,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# Load canceled
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+# Load canceled
+# Load canceled
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim -gui work.tb_main
+# vsim -gui work.tb_main 
+# Start time: 18:08:46 on Jan 04,2026
+# Loading work.tb_main
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# ** Error: (vsim-3033) C:/intelFPGA/18.1/main.v(94): Instantiation of 'register_file' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut File: C:/intelFPGA/18.1/main.v
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# ** Error: (vsim-3033) C:/intelFPGA/18.1/main.v(111): Instantiation of 'alu' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut File: C:/intelFPGA/18.1/main.v
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# Error loading design
+# End time: 18:08:47 on Jan 04,2026, Elapsed time: 0:00:01
+# Errors: 2, Warnings: 0
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim -gui work.tb_main
+# vsim -gui work.tb_main 
+# Start time: 18:11:58 on Jan 04,2026
+# Loading work.tb_main
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# ** Error: (vsim-3033) C:/intelFPGA/18.1/main.v(94): Instantiation of 'register_file' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut File: C:/intelFPGA/18.1/main.v
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# Loading work.ALU
+# Error loading design
+# End time: 18:11:58 on Jan 04,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vsim -gui work.tb_main
+# vsim -gui work.tb_main 
+# Start time: 18:12:46 on Jan 04,2026
+# Loading work.tb_main
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# ** Error: (vsim-3033) C:/intelFPGA/18.1/main.v(94): Instantiation of 'register_file' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut File: C:/intelFPGA/18.1/main.v
+#         Searched libraries:
+#             C:/intelFPGA/18.1/work
+# Loading work.ALU
+# Error loading design
+# End time: 18:12:46 on Jan 04,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim -gui work.tb_main
+# vsim -gui work.tb_main 
+# Start time: 18:13:27 on Jan 04,2026
+# Loading work.tb_main
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# Loading work.register_file
+# Loading work.ALU
+# ** Warning: (vsim-3017) C:/intelFPGA/18.1/main.v(32): [TFMPC] - Too few port connections. Expected 8, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut/PC_unit File: C:/intelFPGA/18.1/pc.v
+# ** Warning: (vsim-3722) C:/intelFPGA/18.1/main.v(32): [TFMPC] - Missing connection for port 'jump_target'.
+# ** Warning: (vsim-3015) C:/intelFPGA/18.1/main.v(111): [PCDPC] - Port size (8) does not match connection size (18) for port 'A'. The port definition is at: C:/intelFPGA/18.1/ALU.v(2).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut/ALU_unit File: C:/intelFPGA/18.1/ALU.v
+# ** Warning: (vsim-3015) C:/intelFPGA/18.1/main.v(111): [PCDPC] - Port size (8) does not match connection size (18) for port 'B'. The port definition is at: C:/intelFPGA/18.1/ALU.v(3).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut/ALU_unit File: C:/intelFPGA/18.1/ALU.v
+# ** Error: (vsim-3063) C:/intelFPGA/18.1/main.v(111): Port 'alu_op' not found in the connected module (3rd connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut/ALU_unit File: C:/intelFPGA/18.1/ALU.v
+# ** Error: (vsim-3063) C:/intelFPGA/18.1/main.v(111): Port 'alu_out' not found in the connected module (4th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut/ALU_unit File: C:/intelFPGA/18.1/ALU.v
+# ** Error: (vsim-3063) C:/intelFPGA/18.1/main.v(111): Port 'zero' not found in the connected module (5th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut/ALU_unit File: C:/intelFPGA/18.1/ALU.v
+# Error loading design
+# End time: 18:13:28 on Jan 04,2026, Elapsed time: 0:00:01
+# Errors: 3, Warnings: 4
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim -gui work.tb_main
+# vsim -gui work.tb_main 
+# Start time: 18:16:44 on Jan 04,2026
+# Loading work.tb_main
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# Loading work.register_file
+# Loading work.alu
+# ** Warning: (vsim-3017) C:/intelFPGA/18.1/main.v(18): [TFMPC] - Too few port connections. Expected 19, found 17.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_main/uut/CU File: C:/intelFPGA/18.1/controlunit.v
+# ** Warning: (vsim-3722) C:/intelFPGA/18.1/main.v(18): [TFMPC] - Missing connection for port 'read_reg_1'.
+# ** Warning: (vsim-3722) C:/intelFPGA/18.1/main.v(18): [TFMPC] - Missing connection for port 'read_reg_2'.
+add wave -position insertpoint  \
+sim:/tb_main/clk \
+sim:/tb_main/reset
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful with warnings.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim -gui work.tb_main
+# End time: 18:20:19 on Jan 04,2026, Elapsed time: 0:03:35
+# Errors: 0, Warnings: 3
+# vsim -gui work.tb_main 
+# Start time: 18:20:19 on Jan 04,2026
+# Loading work.tb_main
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# Loading work.register_file
+# Loading work.alu
+# Compile of ALU.v was successful.
+# Compile of register_file.v was successful.
+# Compile of controlunit.v was successful.
+# Compile of instruction_parts.v was successful.
+# Compile of main.v was successful with warnings.
+# Compile of pc.v was successful.
+# Compile of tb_main.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim -gui work.tb_main
+# End time: 18:29:28 on Jan 04,2026, Elapsed time: 0:09:09
+# Errors: 0, Warnings: 0
+# vsim -gui work.tb_main 
+# Start time: 18:29:28 on Jan 04,2026
+# Loading work.tb_main
+# Loading work.main
+# Loading work.pc
+# Loading work.instruction_parts
+# Loading work.control_unit
+# Loading work.register_file
+# Loading work.alu

@@ -1,0 +1,245 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/intelFPGA/18.1
+valu
+Z1 !s110 1767540561
+!i10b 1
+!s100 YB6COmT_n^Dkh]k6BZBkb1
+IbRWJmekGED`MPkG?^W9RH1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1767539966
+Z3 8C:/intelFPGA/18.1/register_file.v
+Z4 FC:/intelFPGA/18.1/register_file.v
+L0 1
+Z5 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z6 !s108 1767540561.000000
+Z7 !s107 C:/intelFPGA/18.1/register_file.v|
+Z8 !s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/register_file.v|
+!i113 1
+Z9 o-work work
+Z10 tCvgOpt 0
+vALU
+!s110 1767539600
+!i10b 1
+!s100 lc?le<[:QeVnk[XQ1ZOzf3
+IeFAF<@=@@[jaa;70e8;<S1
+R2
+R0
+w1767481887
+8C:/intelFPGA/18.1/ALU.v
+FC:/intelFPGA/18.1/ALU.v
+L0 1
+R5
+r1
+!s85 0
+31
+!s108 1767539600.000000
+!s107 C:/intelFPGA/18.1/ALU.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/ALU.v|
+!i113 1
+R9
+R10
+n@a@l@u
+vALU_tb
+Z11 !s110 1767480745
+!i10b 1
+!s100 i1NTdj:PUSNh[9ZMUoSV;1
+IVX:kTiQF>eGzRTf=Oco`41
+R2
+R0
+w1767480647
+8C:/intelFPGA/18.1/ALU_tb.v
+FC:/intelFPGA/18.1/ALU_tb.v
+L0 3
+R5
+r1
+!s85 0
+31
+Z12 !s108 1767480745.000000
+!s107 C:/intelFPGA/18.1/ALU_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/ALU_tb.v|
+!i113 1
+R9
+R10
+n@a@l@u_tb
+vcontrol_unit
+R1
+!i10b 1
+!s100 nn:]YcCag7A@?oA9djK=_2
+IRV3>YTdh2QU9ZN:Y=GZ]D2
+R2
+R0
+w1767539988
+8C:/intelFPGA/18.1/controlunit.v
+FC:/intelFPGA/18.1/controlunit.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/intelFPGA/18.1/controlunit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/controlunit.v|
+!i113 1
+R9
+R10
+vinstruction_parts
+R1
+!i10b 1
+!s100 GloI0lh[UhD1Wmj7Qi=IY3
+I7E5hKMA2=kg[SC1F=?V283
+R2
+R0
+w1767539938
+8C:/intelFPGA/18.1/instruction_parts.v
+FC:/intelFPGA/18.1/instruction_parts.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/intelFPGA/18.1/instruction_parts.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/instruction_parts.v|
+!i113 1
+R9
+R10
+vmain
+R1
+!i10b 1
+!s100 `cDGgV^Ne]bC_eIR=DK<k2
+IcbnL1hUcGO8OcEOVQzL3D3
+R2
+R0
+w1767540004
+8C:/intelFPGA/18.1/main.v
+FC:/intelFPGA/18.1/main.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/intelFPGA/18.1/main.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/main.v|
+!i113 1
+R9
+R10
+vpc
+R1
+!i10b 1
+!s100 Sokz4<1OdFQIUMHm857o@2
+IVbY<i[8^gQD=zU@ifn:S70
+R2
+R0
+w1767539950
+8C:/intelFPGA/18.1/pc.v
+FC:/intelFPGA/18.1/pc.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/intelFPGA/18.1/pc.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/pc.v|
+!i113 1
+R9
+R10
+vregister_file
+!s110 1767539798
+!i10b 1
+!s100 YmR=@Ka^L=aJNBZ6dN`hd3
+IIfl8<K8z_;8=C1@L_e__@2
+R2
+R0
+w1767539740
+R3
+R4
+L0 1
+R5
+r1
+!s85 0
+31
+!s108 1767539798.000000
+R7
+R8
+!i113 1
+R9
+R10
+vRegisterFile
+R11
+!i10b 1
+!s100 D34<FR=gn8HWjNhk_DH]P3
+IcCTYQSEGhzTkN`?g1YUVM0
+R2
+R0
+w1767209596
+8C:/Users/beyza/OneDrive/Masaüstü/RegisterFile.v
+FC:/Users/beyza/OneDrive/Masaüstü/RegisterFile.v
+L0 1
+R5
+r1
+!s85 0
+31
+R12
+!s107 C:/Users/beyza/OneDrive/Masaüstü/RegisterFile.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/beyza/OneDrive/Masaüstü/RegisterFile.v|
+!i113 1
+R9
+R10
+n@register@file
+vtb_ALU
+!s110 1767538003
+!i10b 1
+!s100 4G^C2inn3G^M8ZC8O2?k40
+IfVM^^:]cAhQY6]ojmof_81
+R2
+R0
+w1767529145
+8C:/intelFPGA/18.1/tb_ALU.v
+FC:/intelFPGA/18.1/tb_ALU.v
+L0 1
+R5
+r1
+!s85 0
+31
+!s108 1767538003.000000
+!s107 C:/intelFPGA/18.1/tb_ALU.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/tb_ALU.v|
+!i113 1
+R9
+R10
+ntb_@a@l@u
+vtb_main
+R1
+!i10b 1
+!s100 J2X1;6CD@EHXABWBUF?>h1
+IX71M`A5CQi2OLUlbYM>k_2
+R2
+R0
+w1767539231
+8C:/intelFPGA/18.1/tb_main.v
+FC:/intelFPGA/18.1/tb_main.v
+L0 2
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/intelFPGA/18.1/tb_main.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA/18.1/tb_main.v|
+!i113 1
+R9
+R10
